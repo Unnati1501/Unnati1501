@@ -24,7 +24,7 @@
 
 ```python
 developer = {
-    "name"       : "Shivay Awasthi",
+    "name"       : "Unnati Saxena",
     "role"       : "Full Stack Developer (in progress)",
     "focus"      : ["AI/ML", "Cybersecurity", "Web Development","Data Analytics"],
     "current"    : "Building an Auction Platform (Hackathon Project)",
