@@ -4,7 +4,7 @@
 - 🔭 Currently working on **AI-Based Phishing Detection System**
 - 🌱 Learning **Machine Learning,Data Analytics & Cybersecurity**
 - 💡 Passionate about building solutions that matter
-- 📍 Based in **Lucknow, India**
+- 📍 Based in **Kanpur, India**
 
 ## 🛠️ Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
