@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm Unnati! 👋
 
-<!--
-**Unnati1501/Unnati1501** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+- 🔭 Currently working on **AI-Based Phishing Detection System**
+- 🌱 Learning **Machine Learning & Cybersecurity**
+- 💡 Passionate about building solutions that matter
+- 📍 Based in **Lucknow, India**
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🏆 Projects
+### 🛡️ AI-Based Phishing Detection System
+- Detects malicious/phishing URLs using ML
+- Built with Python, Flask, SQLAlchemy
+- 🔗 [View Project](https://github.com/SHIVAY1510/AI-Based-Phishing-Detection-System)
+
+## 📊 GitHub Stats
+![Unnati's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Unnati1501&show_icons=true&theme=radical)
