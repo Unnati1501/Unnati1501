@@ -2,7 +2,7 @@
 
 ## 🚀 About Me
 - 🔭 Currently working on **AI-Based Phishing Detection System**
-- 🌱 Learning **Machine Learning & Cybersecurity**
+- 🌱 Learning **Machine Learning,Data Analytics & Cybersecurity**
 - 💡 Passionate about building solutions that matter
 - 📍 Based in **Lucknow, India**
 
