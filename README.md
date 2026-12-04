@@ -1,149 +1,58 @@
-<div align="center">
-
-<!-- Animated header banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Unnati%20Saxena&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20%7C%20Cybersecurity%20%7C%20Data%20Analytics&descAlignY=58&descSize=18&animation=fadeIn" />
-
-
-<!-- Typing animation -->
-<a href="https://git.io/typing-svg">
-     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7DF9FF&center=true&vCenter=true&width=700&lines=Building+real-world+solutions+%F0%9F%9A%80;Data+Analytics+enthusiast+%F0%9F%93%8A;AI+%2B+Cybersecurity+enthusiast+%F0%9F%94%90;Full+Stack+Developer+in+progress+%F0%9F%92%BB;Turning+data+into+insights+%F0%9F%93%88;Open+for+Hackathons+%26+Collabs+%F0%9F%A4%9D" alt="Typing SVG" />
-
+<a href="https://github.com/Unnati1501/Portfolio">
+  <img src="assets/unnati-hero.svg" width="100%" alt="Unnati Saxena — Computer Science Engineering, Machine Learning & Full-Stack Developer. Engineering intelligence. Shipping full-stack.">
 </a>
 
-<br/>
+<p align="center">
+  <a href="https://github.com/Unnati1501/Portfolio"><img src="https://img.shields.io/badge/Portfolio-UNNATI_%E2%80%A2_THE_SERIES-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=githubpages" alt="Portfolio repository"></a>
+  <a href="https://www.linkedin.com/in/unnati-saxena-613ba837a/"><img src="https://img.shields.io/badge/LinkedIn-unnati--saxena-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0Y4RjBGMyIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjhaTTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTNaTTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDVaTTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMFoiLz48L3N2Zz4=" alt="LinkedIn profile"></a>
+  <a href="https://github.com/Unnati1501/LeetCode"><img src="https://img.shields.io/badge/DSA-LeetCode-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=leetcode" alt="LeetCode DSA repository"></a>
+  <a href="mailto:unnati4743@gmail.com"><img src="https://img.shields.io/badge/Email-unnati4743@gmail.com-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=gmail" alt="Email unnati4743@gmail.com"></a>
+</p>
 
-<!-- Social badges -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/unnati-saxena-613ba837a/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SUnnati1501)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Unnati4743@gmail.com)
-[![Hackathon](https://img.shields.io/badge/Status-Open%20to%20Hackathons-brightgreen?style=for-the-badge&logo=devpost&logoColor=white)]()
+<img src="assets/title-about.svg" width="100%" alt="01 About — Hello, I'm Unnati.">
+<img src="assets/about-intro.svg" width="100%" alt="About Unnati Saxena: B.Tech CSE at MPEC Kanpur, CGPA 8.6/10, 2024 to 2028. Team CodeHack across 10+ hackathons. Built Instagram Trend Analyzer, Glam Shop, Phishing Detection System, and Social Media Data Analyzer.">
 
-</div>
+<img src="assets/title-recognition.svg" width="100%" alt="02 Recognition — Proof, on the record.">
+<img src="assets/achievement-motif.svg" width="100%" alt="Vihaan-X IEEE DTU Offline Round and Certificate of Appreciation, HP Power Lab 2.0 Round 1, Adobe University Hackathon, Tata Imagination Challenge 2026, 10+ hackathons as Team CodeHack, B.Tech CSE CGPA 8.6/10 through 4th Sem.">
 
----
+<img src="assets/title-work.svg" width="100%" alt="03 Selected work — Systems, shipped.">
 
-## 👨‍💻 About Me
+<a href="https://github.com/Unnati1501/Trend-Analyzer"><img src="assets/project-trend-analyzer.svg" width="100%" alt="Instagram Trend Analyzer: AI-powered platform detecting emerging Instagram trends and evaluating creator performance."></a>
+<p align="center">
+  <a href="https://github.com/Unnati1501/Trend-Analyzer"><img src="https://img.shields.io/badge/Repository-Trend_Analyzer-451126?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=github" alt="Trend Analyzer repository"></a>
+</p>
 
-```python
-developer = {
-    "name"       : "Unnati Saxena",
-    "role"       : "Full Stack Developer (in progress)",
-    "focus"      : ["AI/ML", "Cybersecurity", "Web Development","Data Analytics"],
-    "current"    : "Building an Auction Platform (Hackathon Project)",
-    "learning"   : ["Django", "Flask", "React", "PostgreSQL"],
-    "goal"       : "Become a Full Stack Developer solving real-world problems",
-    "open_to"    : ["Hackathons", "Open Source", "Collabs", "Internships"],
-    "fun_fact"   : "I love projects that make the internet safer 🔐"
-}
-```
+<a href="https://github.com/Unnati1501/Portfolio"><img src="assets/project-glam-shop.svg" width="100%" alt="Glam Shop: Full-stack beauty and cosmetics e-commerce platform using React.js, Node.js, Express.js, and PostgreSQL."></a>
 
----
+<a href="https://github.com/Unnati1501/Portfolio"><img src="assets/project-phishing-detector.svg" width="100%" alt="Phishing Detection System: Supervised machine learning model classifying phishing websites from extracted website features."></a>
 
-## 🚀 Featured Projects
+<a href="https://github.com/Unnati1501/Social-Media-Data-Analyser"><img src="assets/project-social-analyzer.svg" width="100%" alt="Social Media Data Analyzer: Analytics application collecting, processing, and visualizing large-scale social media data."></a>
+<p align="center">
+  <a href="https://github.com/Unnati1501/Social-Media-Data-Analyser"><img src="https://img.shields.io/badge/Repository-Social_Media_Data_Analyser-451126?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=github" alt="Social Media Data Analyser repository"></a>
+</p>
 
-### 🛡️ AI-Based Phishing Detection System
-> **Keeping users safe from malicious websites using Machine Learning**
+<img src="assets/title-toolkit.svg" width="100%" alt="04 Toolkit — The tools I reach for.">
+<img src="assets/tech-constellation.svg" width="100%" alt="Tech stack: Python, C++, JavaScript, React.js, Node.js, Express.js, HTML, CSS, Scikit-learn, Pandas, NumPy, Data Analysis, PostgreSQL, MongoDB, SQL, AWS, Git, GitHub, DSA, OOP, DBMS, Operating Systems.">
 
-| Detail | Info |
-|--------|------|
-| 🎯 Problem | Phishing websites steal millions of users' credentials every year |
-| 🤖 Solution | ML model that analyzes URLs & site features to predict phishing risk in real-time |
-| ⚙️ Tech Stack | Python · Flask · Scikit-learn · PostgreSQL · HTML/CSS |
-| 📊 Model | Trained on real phishing datasets · Naive Bayes + Random Forest |
-| 🌐 Status | ✅ Functional — Live demo coming soon |
+<img src="assets/title-commits.svg" width="100%" alt="05 Commit log — A year of building.">
+<img src="assets/contribution-snake.svg" width="100%" alt="Animated snake eating Unnati Saxena's real public GitHub contributions over the past year. Re-rendered daily.">
 
-[![View Project](https://img.shields.io/badge/View%20Project-AI%20Phishing%20Detection-blueviolet?style=for-the-badge&logo=github)](https://github.com/SHIVAY1510/AI-Based-Phishing-Detection-System)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Unnati1501&show_icons=true&hide_rank=true&hide_border=true&border_radius=16&bg_color=190B12&title_color=E5B5C7&text_color=B6A3AC&icon_color=C77B9B&custom_title=GitHub%20at%20a%20glance" width="400" alt="GitHub stats for Unnati1501">
+</p>
 
----
+<img src="assets/title-certifications.svg" width="100%" alt="06 Certifications — Cloud and AI, verified.">
+<img src="assets/certifications.svg" width="100%" alt="Certifications: AWS Certified Cloud Practitioner – Beginner, Fundamentals of Generative AI, and HP LIFE – AI for Beginners.">
 
-### 🛒 Auction Platform *(Hackathon Project — In Progress)*
-> **Real-time bidding system with smart suggestions**
+<img src="assets/title-connect.svg" width="100%" alt="07 Connect — Let's build something real.">
 
-| Detail | Info |
-|--------|------|
-| 🎯 Problem | No transparent, smart, real-time auction platform for small sellers |
-| ⚡ Features | Real-time bidding · Admin & Bidder panels · Smart bid suggestions |
-| 🔒 Security | Secure authentication · Role-based access |
-| ⚙️ Tech Stack | Python · Django · PostgreSQL · JavaScript · WebSockets |
-| 🌐 Status | 🔧 Active development |
+<p align="center">
+  <a href="mailto:unnati4743@gmail.com"><img src="https://img.shields.io/badge/Email-unnati4743@gmail.com-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=gmail" alt="Email unnati4743@gmail.com"></a>
+  <a href="https://www.linkedin.com/in/unnati-saxena-613ba837a/"><img src="https://img.shields.io/badge/LinkedIn-unnati--saxena-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0Y4RjBGMyIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjhaTTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTNaTTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDVaTTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMFoiLz48L3N2Zz4=" alt="LinkedIn profile"></a>
+  <a href="https://github.com/Unnati1501/LeetCode"><img src="https://img.shields.io/badge/DSA-LeetCode-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=leetcode" alt="LeetCode DSA repository"></a>
+  <a href="https://github.com/Unnati1501/Portfolio"><img src="https://img.shields.io/badge/Portfolio-UNNATI_%E2%80%A2_THE_SERIES-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=githubpages" alt="Portfolio repository"></a>
+</p>
 
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Backend & Database
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### AI / ML
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Unnati1501&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Unnati1501&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=SHIVAY1510&theme=tokyonight&hide_border=true" />
-</div>
-
----
-
-## 🏆 Hackathon Goals
-
-```
-✅ Built AI project solving a real-world cybersecurity problem
-✅ Full-stack skills: Frontend + Backend + Database + ML
-🔧 Currently: Auction Platform — real-time bidding system
-🎯 Next: Deploy live demos · Contribute to open source · Win a hackathon
-```
-
----
-
-## 🤝 Let's Connect & Build Together
-
-> I'm actively looking for **hackathon teammates**, **open source collabs**, and **internship opportunities**.  
-> If you're building something cool in **AI, Web Dev, or Cybersecurity** — let's talk!
-
-<div align="center">
-
-[![Email Me](https://img.shields.io/badge/📧%20Email%20Me-Unnati4743%40gmail.com-red?style=for-the-badge)](mailto:Unnati4743@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer"/>
-
-*"I love building projects that solve real-world problems 🚀"*
-
-![Profile Views](https://komarev.com/ghpvc/?username=Unnati1501color=blueviolet&style=for-the-badge)
-
-</div>
+<a href="https://github.com/Unnati1501/Portfolio">
+  <img src="assets/unnati-footer.svg" width="100%" alt="Unnati — Building intelligent ML and full-stack systems.">
+</a>
