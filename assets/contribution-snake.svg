@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="1200" height="410" role="img" aria-labelledby="hm-title hm-desc">
   <title id="hm-title">GitHub contributions for @Unnati1501</title>
-  <desc id="hm-desc">475 contributions from 21 Dec 2025 to 25 Dec 2026: 75 active days, longest streak 16 days, busiest day 36 contributions on 5 Oct 2026. Source: public GitHub contribution calendar, snapshot 25 Dec 2026.</desc>
+  <desc id="hm-desc">507 contributions from 21 Dec 2025 to 26 Dec 2026: 76 active days, longest streak 16 days, busiest day 36 contributions on 5 Oct 2026. Source: public GitHub contribution calendar, snapshot 26 Dec 2026.</desc>
   <defs>
     <linearGradient id="hm-bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#190B12"/><stop offset="1" stop-color="#10070C"/>
@@ -31,13 +31,13 @@
     <text class="hm-serif" x="54" y="110" font-size="27" font-weight="300" fill="#F8F0F3">A year of building, <tspan font-style="italic" fill="#E5B5C7">one square</tspan> at a time.</text>
     <g transform="translate(610 58)">
       <text class="hm-mono" font-size="10" letter-spacing="1.8" fill="#C77B9B">CONTRIBUTIONS</text>
-      <text class="hm-serif" y="44" font-size="36" font-weight="300" fill="#F8F0F3">475</text>
+      <text class="hm-serif" y="44" font-size="36" font-weight="300" fill="#F8F0F3">507</text>
       <text class="hm-mono" y="64" font-size="9.5" fill="#B6A3AC">Dec 2025 – Dec 2026</text>
     </g>
     <g transform="translate(760 58)">
       <text class="hm-mono" font-size="10" letter-spacing="1.8" fill="#C77B9B">ACTIVE DAYS</text>
-      <text class="hm-serif" y="44" font-size="36" font-weight="300" fill="#F8F0F3">75</text>
-      <text class="hm-mono" y="64" font-size="9.5" fill="#B6A3AC">of 370 days</text>
+      <text class="hm-serif" y="44" font-size="36" font-weight="300" fill="#F8F0F3">76</text>
+      <text class="hm-mono" y="64" font-size="9.5" fill="#B6A3AC">of 371 days</text>
     </g>
     <g transform="translate(910 58)">
       <text class="hm-mono" font-size="10" letter-spacing="1.8" fill="#C77B9B">LONGEST STREAK</text>
@@ -343,7 +343,7 @@
     <rect class="hm-c" style="animation-delay:1.049s" x="878" y="201" width="15" height="15" rx="3.5" fill="#1C0C15"><title>0 contributions · 28 Sep 2026</title></rect>
     <rect class="hm-c" style="animation-delay:1.078s" x="878" y="220" width="15" height="15" rx="3.5" fill="#1C0C15"><title>0 contributions · 29 Sep 2026</title></rect>
     <rect class="hm-c" style="animation-delay:1.106s" x="878" y="239" width="15" height="15" rx="3.5" fill="#451126"><title>6 contributions · 30 Sep 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.6519" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
-    <rect class="hm-c" style="animation-delay:1.135s" x="878" y="258" width="15" height="15" rx="3.5" fill="#A12556"><title>15 contributions · 1 Oct 2026</title><animate attributeName="fill" values="#A12556;#1C0C15" keyTimes="0;0.6542" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
+    <rect class="hm-c" style="animation-delay:1.135s" x="878" y="258" width="15" height="15" rx="3.5" fill="#701A3D"><title>15 contributions · 1 Oct 2026</title><animate attributeName="fill" values="#701A3D;#1C0C15" keyTimes="0;0.6542" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.164s" x="878" y="277" width="15" height="15" rx="3.5" fill="#451126"><title>4 contributions · 2 Oct 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.6565" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.193s" x="878" y="296" width="15" height="15" rx="3.5" fill="#451126"><title>7 contributions · 3 Oct 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.6588" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.038s" x="897" y="182" width="15" height="15" rx="3.5" fill="#1C0C15"><title>0 contributions · 4 Oct 2026</title></rect>
@@ -352,14 +352,14 @@
     <rect class="hm-c" style="animation-delay:1.124s" x="897" y="239" width="15" height="15" rx="3.5" fill="#A12556"><title>18 contributions · 7 Oct 2026</title><animate attributeName="fill" values="#A12556;#1C0C15" keyTimes="0;0.6680" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.153s" x="897" y="258" width="15" height="15" rx="3.5" fill="#701A3D"><title>10 contributions · 8 Oct 2026</title><animate attributeName="fill" values="#701A3D;#1C0C15" keyTimes="0;0.6657" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.182s" x="897" y="277" width="15" height="15" rx="3.5" fill="#701A3D"><title>12 contributions · 9 Oct 2026</title><animate attributeName="fill" values="#701A3D;#1C0C15" keyTimes="0;0.6634" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
-    <rect class="hm-c" style="animation-delay:1.211s" x="897" y="296" width="15" height="15" rx="3.5" fill="#A12556"><title>15 contributions · 10 Oct 2026</title><animate attributeName="fill" values="#A12556;#1C0C15" keyTimes="0;0.6611" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
+    <rect class="hm-c" style="animation-delay:1.211s" x="897" y="296" width="15" height="15" rx="3.5" fill="#701A3D"><title>15 contributions · 10 Oct 2026</title><animate attributeName="fill" values="#701A3D;#1C0C15" keyTimes="0;0.6611" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.056s" x="916" y="182" width="15" height="15" rx="3.5" fill="#451126"><title>4 contributions · 11 Oct 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.6772" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.085s" x="916" y="201" width="15" height="15" rx="3.5" fill="#451126"><title>2 contributions · 12 Oct 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.6795" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.114s" x="916" y="220" width="15" height="15" rx="3.5" fill="#E5B5C7" filter="url(#hm-glow)"><title>29 contributions · 13 Oct 2026</title><animate attributeName="fill" values="#E5B5C7;#1C0C15" keyTimes="0;0.6818" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.142s" x="916" y="239" width="15" height="15" rx="3.5" fill="#451126"><title>1 contribution · 14 Oct 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.6841" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.171s" x="916" y="258" width="15" height="15" rx="3.5" fill="#451126"><title>1 contribution · 15 Oct 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.6864" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.200s" x="916" y="277" width="15" height="15" rx="3.5" fill="#A12556"><title>17 contributions · 16 Oct 2026</title><animate attributeName="fill" values="#A12556;#1C0C15" keyTimes="0;0.6886" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
-    <rect class="hm-c" style="animation-delay:1.229s" x="916" y="296" width="15" height="15" rx="3.5" fill="#701A3D"><title>8 contributions · 17 Oct 2026</title><animate attributeName="fill" values="#701A3D;#1C0C15" keyTimes="0;0.6909" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
+    <rect class="hm-c" style="animation-delay:1.229s" x="916" y="296" width="15" height="15" rx="3.5" fill="#451126"><title>8 contributions · 17 Oct 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.6909" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.074s" x="935" y="182" width="15" height="15" rx="3.5" fill="#451126"><title>4 contributions · 18 Oct 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.7070" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.103s" x="935" y="201" width="15" height="15" rx="3.5" fill="#451126"><title>1 contribution · 19 Oct 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.7047" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.132s" x="935" y="220" width="15" height="15" rx="3.5" fill="#1C0C15"><title>0 contributions · 20 Oct 2026</title></rect>
@@ -379,7 +379,7 @@
     <rect class="hm-c" style="animation-delay:1.168s" x="973" y="220" width="15" height="15" rx="3.5" fill="#451126"><title>4 contributions · 3 Nov 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.7346" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.196s" x="973" y="239" width="15" height="15" rx="3.5" fill="#451126"><title>1 contribution · 4 Nov 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.7323" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.225s" x="973" y="258" width="15" height="15" rx="3.5" fill="#1C0C15"><title>0 contributions · 5 Nov 2026</title></rect>
-    <rect class="hm-c" style="animation-delay:1.254s" x="973" y="277" width="15" height="15" rx="3.5" fill="#701A3D"><title>8 contributions · 6 Nov 2026</title><animate attributeName="fill" values="#701A3D;#1C0C15" keyTimes="0;0.7277" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
+    <rect class="hm-c" style="animation-delay:1.254s" x="973" y="277" width="15" height="15" rx="3.5" fill="#451126"><title>8 contributions · 6 Nov 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.7277" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.283s" x="973" y="296" width="15" height="15" rx="3.5" fill="#1C0C15"><title>0 contributions · 7 Nov 2026</title></rect>
     <rect class="hm-c" style="animation-delay:1.128s" x="992" y="182" width="15" height="15" rx="3.5" fill="#451126"><title>4 contributions · 8 Nov 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.7414" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.157s" x="992" y="201" width="15" height="15" rx="3.5" fill="#1C0C15"><title>0 contributions · 9 Nov 2026</title></rect>
@@ -402,7 +402,7 @@
     <rect class="hm-c" style="animation-delay:1.279s" x="1030" y="258" width="15" height="15" rx="3.5" fill="#451126"><title>3 contributions · 26 Nov 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.7828" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.308s" x="1030" y="277" width="15" height="15" rx="3.5" fill="#451126"><title>4 contributions · 27 Nov 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.7851" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.337s" x="1030" y="296" width="15" height="15" rx="3.5" fill="#1C0C15"><title>0 contributions · 28 Nov 2026</title></rect>
-    <rect class="hm-c" style="animation-delay:1.182s" x="1049" y="182" width="15" height="15" rx="3.5" fill="#701A3D"><title>8 contributions · 29 Nov 2026</title><animate attributeName="fill" values="#701A3D;#1C0C15" keyTimes="0;0.8034" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
+    <rect class="hm-c" style="animation-delay:1.182s" x="1049" y="182" width="15" height="15" rx="3.5" fill="#451126"><title>8 contributions · 29 Nov 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.8034" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.211s" x="1049" y="201" width="15" height="15" rx="3.5" fill="#1C0C15"><title>0 contributions · 30 Nov 2026</title></rect>
     <rect class="hm-c" style="animation-delay:1.240s" x="1049" y="220" width="15" height="15" rx="3.5" fill="#1C0C15"><title>0 contributions · 1 Dec 2026</title></rect>
     <rect class="hm-c" style="animation-delay:1.268s" x="1049" y="239" width="15" height="15" rx="3.5" fill="#701A3D"><title>13 contributions · 2 Dec 2026</title><animate attributeName="fill" values="#701A3D;#1C0C15" keyTimes="0;0.7965" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
@@ -422,13 +422,14 @@
     <rect class="hm-c" style="animation-delay:1.304s" x="1087" y="239" width="15" height="15" rx="3.5" fill="#451126"><title>4 contributions · 16 Dec 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.8287" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.333s" x="1087" y="258" width="15" height="15" rx="3.5" fill="#451126"><title>4 contributions · 17 Dec 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.8264" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.362s" x="1087" y="277" width="15" height="15" rx="3.5" fill="#451126"><title>4 contributions · 18 Dec 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.8241" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
-    <rect class="hm-c" style="animation-delay:1.391s" x="1087" y="296" width="15" height="15" rx="3.5" fill="#701A3D"><title>8 contributions · 19 Dec 2026</title><animate attributeName="fill" values="#701A3D;#1C0C15" keyTimes="0;0.8218" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
+    <rect class="hm-c" style="animation-delay:1.391s" x="1087" y="296" width="15" height="15" rx="3.5" fill="#451126"><title>8 contributions · 19 Dec 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.8218" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.236s" x="1106" y="182" width="15" height="15" rx="3.5" fill="#1C0C15"><title>0 contributions · 20 Dec 2026</title></rect>
     <rect class="hm-c" style="animation-delay:1.265s" x="1106" y="201" width="15" height="15" rx="3.5" fill="#451126"><title>4 contributions · 21 Dec 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.8402" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.294s" x="1106" y="220" width="15" height="15" rx="3.5" fill="#451126"><title>4 contributions · 22 Dec 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.8424" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.322s" x="1106" y="239" width="15" height="15" rx="3.5" fill="#451126"><title>4 contributions · 23 Dec 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.8447" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.351s" x="1106" y="258" width="15" height="15" rx="3.5" fill="#451126"><title>4 contributions · 24 Dec 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.8470" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.380s" x="1106" y="277" width="15" height="15" rx="3.5" fill="#451126"><title>3 contributions · 25 Dec 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.8493" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
+    <rect class="hm-c" style="animation-delay:1.409s" x="1106" y="296" width="15" height="15" rx="3.5" fill="#E5B5C7" filter="url(#hm-glow)"><title>32 contributions · 26 Dec 2026</title><animate attributeName="fill" values="#E5B5C7;#1C0C15" keyTimes="0;0.8516" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
   </g>
 
   <g class="hm-motion">
@@ -485,7 +486,7 @@
     </g>
 
   <g class="hm-fade">
-    <text class="hm-mono" x="56" y="382" font-size="10.5" fill="#B6A3AC">Source: public GitHub contribution calendar for @Unnati1501 · snapshot 25 Dec 2026 · refreshed daily</text>
+    <text class="hm-mono" x="56" y="382" font-size="10.5" fill="#B6A3AC">Source: public GitHub contribution calendar for @Unnati1501 · snapshot 26 Dec 2026 · refreshed daily</text>
     <text class="hm-mono" x="984" y="382" font-size="10.5" fill="#B6A3AC">Less</text>
     <rect x="1020" y="372" width="12" height="12" rx="3" fill="#1C0C15"/><rect x="1038" y="372" width="12" height="12" rx="3" fill="#451126"/><rect x="1056" y="372" width="12" height="12" rx="3" fill="#701A3D"/><rect x="1074" y="372" width="12" height="12" rx="3" fill="#A12556"/><rect x="1092" y="372" width="12" height="12" rx="3" fill="#E5B5C7"/>
     <text class="hm-mono" x="1114" y="382" font-size="10.5" fill="#B6A3AC">More</text>
